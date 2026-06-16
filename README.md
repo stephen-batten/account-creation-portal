@@ -6,7 +6,7 @@
 
 <img src="client\src\assets\gitExample3.png">
 
-A full-stack account creation platform that utilizes a Json Web Token authentication state management and a dynamic toast notification system.
+A full-stack account creation platform that utilizes JSON Web Token authentication state management and a dynamic toast notification system.
 
 ## Features
 - Responsive UI
